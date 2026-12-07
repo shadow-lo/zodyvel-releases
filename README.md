@@ -3,16 +3,15 @@
 </p>
 
 <h1 align="center">Zodyvel downloads</h1>
-<p align="center"><b>Installers and release notes for Zodyvel, the tiny island on top of your Windows screen.</b></p>
+<p align="center"><b>Installers and release notes for Zodyvel, a tiny island on top of your Windows screen with a friendly assistant inside.</b></p>
 
 <p align="center">
   <a href="https://github.com/shadow-lo/zodyvel-releases/releases/latest"><img alt="Download latest" src="https://img.shields.io/badge/%E2%AC%87%20download-latest%20release-8B7CFF?style=for-the-badge"></a>
   <a href="https://github.com/shadow-lo/zodyvel"><img alt="Source code" src="https://img.shields.io/badge/source-shadow--lo%2Fzodyvel-6FE3CF?style=for-the-badge"></a>
 </p>
+
 <p align="center">
-  <img alt="Windows 11" src="https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white">
-  <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white">
-  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-6FE3CF">
+  <img src="docs/island.svg" alt="The Zodyvel island opened over the desktop" width="820">
 </p>
 
 ## ⬇️ Install
@@ -23,25 +22,16 @@
 
 Requires Windows 11 (WebView2 is built in). The app updates itself when a new version is published here.
 
-## ✨ What is Zodyvel?
+## 💜 What is Zodyvel?
 
-- 🤖 **AI agents:** live Claude Code / Codex status, approve or deny tool requests from the island.
-- 🎵 **Music:** whatever plays through Windows media controls.
-- 📊 **System load:** CPU, RAM and GPU at a glance.
-- 💜 **Zody:** the island's mascot, with glowing eyes that show what is going on.
-- 🎮 Hides itself during full-screen games, videos and presentations.
+<img src="docs/zody-blink.svg" alt="Zody blinking" width="110" align="left">
+
+Zodyvel shows what your AI agents (Claude Code, Codex) are doing, lets you approve or deny their requests, shows your music and system load, and gives you **Zody**: a mascot who runs small jobs for you when you ask, such as summarizing GitHub activity or checking your forks. Nothing risky happens without your approval.
+
+<br clear="left">
+
+<p align="center">
+  <img src="docs/dots.svg" alt="Zody Dots: working, thinking, needs approval, done, error" width="820">
+</p>
 
 Source code and details: **[shadow-lo/zodyvel](https://github.com/shadow-lo/zodyvel)** (MIT).
-
----
-
-## 🇹🇷 Türkçe
-
-**Zodyvel**, Windows ekranının üst ortasında yaşayan hafif bir ada: AI ajanlarının durumu ve onayları, çalan müzik, sistem yükü. Maskotu **Zody**.
-
-**Kurulum:**
-1. **[Son sürüm](https://github.com/shadow-lo/zodyvel-releases/releases/latest)** sayfasını aç.
-2. **Assets** altından kurulum dosyasını (`.exe`) indirip çalıştır.
-3. Fareyi ekranın üst ortasına götür, ada açılır.
-
-Windows 11 gerekir. Yeni sürüm burada yayımlanınca uygulama kendini günceller. Kaynak kod: [shadow-lo/zodyvel](https://github.com/shadow-lo/zodyvel).
